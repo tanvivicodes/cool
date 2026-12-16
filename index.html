@@ -6,18 +6,22 @@
   <title>Your Name — Computational Biophysics & Neurotechnology</title>
   <style>
     :root {
-      --bg-primary: #FDFBFA;          /* Silk Chiffon Ivory */
-      --bg-secondary: #F8F4F2;        /* Soft Champagne Blush */
-      --bg-card: #FFFFFF;             /* Pure Atelier White */
-      --text-primary: #141113;        /* Deep Velvet Espresso */
-      --text-secondary: #483F44;      /* Muted Plum-Charcoal */
-      --text-muted: #82757B;          /* Warm Taupe-Gray */
-      --border-hairline: #E8DFE2;     /* Delicate Silk Hairline */
-      --accent: #9E2A47;              /* Editorial Crimson-Bordeaux */
-      --accent-gold: #B07D62;         /* Warm Champagne Bronze */
+      /* Haute-Couture "Vogue x Poo" Editorial Palette:
+         Silk Cream, Jet Couture Noir, Sunlit Champagne & Hot Editorial Rose */
+      --bg-primary: #FAF7F4;          /* Warm Silk Atelier Ivory */
+      --bg-secondary: #F3ECE7;        /* Soft Cashmere Cream */
+      --bg-card: #FFFFFF;             /* Crisp Gallery White */
+      --text-primary: #0D0B0C;        /* Stark Runway Ink */
+      --text-secondary: #3E363A;      /* Espresso Editorial Body */
+      --text-muted: #7C6F75;          /* Warm Cashmere Gray */
+      --border-hairline: #E3D9D4;     /* Fine Couture Seam */
+      --border-dark: #0D0B0C;
+      --accent: #C81D5A;              /* Unapologetic Vogue Hot Magenta-Crimson */
+      --accent-champagne: #C49A6C;    /* Gilded Champagne Gold */
+      --accent-blush: #F6DCE5;        /* Silk Ribbon Blush */
       
       --font-serif: 'Didot', 'Bodoni MT', 'Playfair Display', 'Times New Roman', Georgia, serif;
-      --font-sans: -apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif;
+      --font-sans: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', 'Inter', Arial, sans-serif;
       --font-mono: ui-monospace, 'SFMono-Regular', 'JetBrains Mono', Menlo, Monaco, Consolas, monospace;
     }
 
@@ -42,55 +46,80 @@
       overflow-x: hidden;
     }
 
-    .container {
-      max-width: 1080px;
-      margin: 0 auto;
-      padding: 0 2rem;
+    /* Top Vogue Masthead Strip */
+    .masthead-bar {
+      background-color: var(--text-primary);
+      color: #FFFFFF;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      padding: 0.55rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
     }
 
-    /* Sticky Parisian Editorial Nav */
+    .masthead-bar span.accent-star {
+      color: var(--accent-champagne);
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 0 2.25rem;
+    }
+
+    /* Editorial Navigation */
     header {
       position: sticky;
       top: 0;
       z-index: 50;
-      background-color: rgba(253, 251, 250, 0.88);
-      backdrop-filter: blur(16px);
-      -webkit-backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border-hairline);
+      background-color: rgba(250, 247, 244, 0.9);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom: 1px solid var(--border-dark);
     }
 
     .nav-inner {
       display: flex;
       justify-content: space-between;
       align-items: center;
-      height: 76px;
+      height: 78px;
     }
 
     .brand {
       font-family: var(--font-serif);
-      font-size: 1.65rem;
+      font-size: 1.85rem;
       font-weight: 400;
-      font-style: italic;
       color: var(--text-primary);
       text-decoration: none;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.03em;
+      display: flex;
+      align-items: baseline;
+      gap: 0.45rem;
+    }
+
+    .brand em {
+      font-style: italic;
+      color: var(--accent);
     }
 
     .nav-links {
       display: flex;
-      gap: 2.25rem;
+      gap: 2.5rem;
       list-style: none;
     }
 
     .nav-links a {
       font-family: var(--font-mono);
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--text-secondary);
+      letter-spacing: 0.12em;
+      color: var(--text-primary);
       text-decoration: none;
       position: relative;
-      padding-bottom: 3px;
+      padding-bottom: 4px;
       transition: color 0.25s ease;
     }
 
@@ -100,9 +129,9 @@
       left: 0;
       bottom: 0;
       width: 0%;
-      height: 1px;
+      height: 1.5px;
       background-color: var(--accent);
-      transition: width 0.28s ease;
+      transition: width 0.28s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .nav-links a:hover {
@@ -113,14 +142,14 @@
       width: 100%;
     }
 
-    /* Hero Section + Interactive Dendritic Canvas */
+    /* Hero Editorial Spread + Interactive Biophysical Light-Filament Simulation */
     .hero-wrapper {
       position: relative;
-      border-bottom: 1px solid var(--border-hairline);
+      border-bottom: 1px solid var(--border-dark);
       overflow: hidden;
       background:
-        radial-gradient(circle at 82% 35%, rgba(176, 125, 98, 0.11), transparent 52%),
-        radial-gradient(circle at 18% 80%, rgba(158, 42, 71, 0.05), transparent 45%),
+        radial-gradient(circle at 80% 45%, rgba(200, 29, 90, 0.06), transparent 48%),
+        radial-gradient(circle at 70% 25%, rgba(196, 154, 108, 0.12), transparent 52%),
         var(--bg-primary);
       cursor: crosshair;
       user-select: none;
@@ -136,18 +165,25 @@
       pointer-events: none;
     }
 
-    .hero-content {
+    .hero-grid {
       position: relative;
       z-index: 1;
-      padding: 8rem 0 7rem;
-      max-width: 820px;
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      align-items: center;
+      gap: 2rem;
+      padding: 6.5rem 0 6rem;
       pointer-events: none;
     }
 
-    .hero-content a,
-    .hero-content button,
+    .hero-left {
+      pointer-events: none;
+    }
+
+    .hero-left a,
+    .hero-left button,
     .mono-tag,
-    .neuro-console {
+    .editorial-controls {
       pointer-events: auto;
     }
 
@@ -156,69 +192,68 @@
       align-items: center;
       gap: 0.6rem;
       font-family: var(--font-mono);
-      font-size: 0.73rem;
+      font-size: 0.72rem;
       font-weight: 500;
       text-transform: uppercase;
-      letter-spacing: 0.12em;
-      color: var(--accent);
-      background-color: rgba(255, 255, 255, 0.88);
-      border: 1px solid var(--border-hairline);
-      padding: 0.4rem 0.95rem;
+      letter-spacing: 0.14em;
+      color: var(--text-primary);
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-dark);
+      padding: 0.42rem 1rem;
       border-radius: 9999px;
-      margin-bottom: 1.85rem;
-      backdrop-filter: blur(8px);
-      box-shadow: 0 4px 14px rgba(20, 17, 19, 0.04);
+      margin-bottom: 2rem;
+      box-shadow: 3px 3px 0px var(--accent-blush);
     }
 
-    .mono-tag::before {
-      content: "✦";
-      font-size: 0.7rem;
+    .mono-tag span {
       color: var(--accent);
     }
 
     .hero-headline {
       font-family: var(--font-serif);
-      font-size: clamp(2.6rem, 5vw, 3.85rem);
+      font-size: clamp(2.85rem, 5.4vw, 4.35rem);
       font-weight: 400;
-      line-height: 1.1;
-      letter-spacing: -0.025em;
+      line-height: 1.04;
+      letter-spacing: -0.03em;
       color: var(--text-primary);
       margin-bottom: 1.85rem;
-      text-shadow: 0 1px 22px rgba(253, 251, 250, 0.95);
+      text-shadow: 0 2px 24px rgba(250, 247, 244, 0.96);
     }
 
     .hero-headline em {
       font-style: italic;
       color: var(--accent);
+      font-weight: 400;
     }
 
     .hero-bio {
       font-size: 1.125rem;
       line-height: 1.78;
       color: var(--text-secondary);
-      max-width: 640px;
+      max-width: 600px;
       margin-bottom: 2.5rem;
-      background: rgba(253, 251, 250, 0.72);
+      background: rgba(250, 247, 244, 0.78);
       backdrop-filter: blur(4px);
-      border-radius: 6px;
+      padding: 0.25rem 0;
     }
 
-    /* Editorial Pill Buttons */
+    /* High-Fashion Pill Buttons */
     .pill-group {
       display: flex;
       flex-wrap: wrap;
       gap: 0.85rem;
-      margin-bottom: 2.25rem;
+      margin-bottom: 2.5rem;
     }
 
     .pill-btn {
       display: inline-flex;
       align-items: center;
       gap: 0.5rem;
-      padding: 0.7rem 1.45rem;
+      padding: 0.75rem 1.55rem;
       border-radius: 9999px;
-      font-size: 0.875rem;
+      font-size: 0.85rem;
       font-weight: 500;
+      letter-spacing: 0.01em;
       text-decoration: none;
       transition: all 0.25s cubic-bezier(0.22, 1, 0.36, 1);
       cursor: pointer;
@@ -233,119 +268,146 @@
     .pill-btn-primary:hover {
       background-color: var(--accent);
       border-color: var(--accent);
-      box-shadow: 0 8px 22px -6px rgba(158, 42, 71, 0.4);
+      box-shadow: 0 10px 24px -6px rgba(200, 29, 90, 0.45);
       transform: translateY(-2px);
     }
 
     .pill-btn-secondary {
-      background-color: rgba(255, 255, 255, 0.94);
+      background-color: #FFFFFF;
       color: var(--text-primary);
-      border: 1px solid var(--border-hairline);
+      border: 1px solid var(--border-dark);
     }
 
     .pill-btn-secondary:hover {
+      background-color: var(--accent-blush);
       border-color: var(--accent);
       color: var(--accent);
-      background-color: #FFFFFF;
       transform: translateY(-2px);
     }
 
-    /* Interactive Electrophysiology Console Pill */
-    .neuro-console {
+    /* Sleek Interactive Electrophysiology Atelier Strip */
+    .editorial-controls {
       display: inline-flex;
       align-items: center;
-      gap: 0.85rem;
+      gap: 0.9rem;
       flex-wrap: wrap;
-      background-color: rgba(255, 255, 255, 0.92);
-      border: 1px solid var(--border-hairline);
+      background-color: #FFFFFF;
+      border: 1px solid var(--border-dark);
       border-radius: 9999px;
-      padding: 0.45rem 1.1rem;
-      backdrop-filter: blur(10px);
-      box-shadow: 0 6px 20px -8px rgba(20, 17, 19, 0.12);
+      padding: 0.45rem 1.15rem;
+      box-shadow: 4px 4px 0px rgba(13, 11, 12, 0.06);
     }
 
-    .console-status {
+    .live-badge {
       display: inline-flex;
       align-items: center;
       gap: 0.45rem;
       font-family: var(--font-mono);
       font-size: 0.7rem;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--text-secondary);
+      letter-spacing: 0.09em;
+      color: var(--text-primary);
     }
 
-    .status-led {
-      width: 6px;
-      height: 6px;
+    .pulse-gem {
+      width: 7px;
+      height: 7px;
       border-radius: 50%;
-      background-color: var(--accent-gold);
-      transition: background-color 0.2s ease, transform 0.2s ease;
+      background-color: var(--accent-champagne);
+      transition: transform 0.2s ease, background-color 0.2s ease;
     }
 
-    .status-led.firing {
+    .pulse-gem.active {
       background-color: var(--accent);
-      transform: scale(1.4);
+      transform: scale(1.45);
     }
 
-    .console-divider {
+    .sep {
       width: 1px;
       height: 14px;
       background-color: var(--border-hairline);
     }
 
-    .console-btn {
+    #oscilloscope {
+      width: 90px;
+      height: 22px;
+      display: block;
+    }
+
+    .ctrl-action {
       background: none;
       border: none;
       font-family: var(--font-mono);
       font-size: 0.7rem;
       text-transform: uppercase;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.09em;
       color: var(--accent);
+      font-weight: 500;
       cursor: pointer;
       padding: 0.15rem 0.35rem;
-      border-radius: 4px;
-      transition: background-color 0.2s ease, color 0.2s ease;
+      transition: opacity 0.2s ease;
     }
 
-    .console-btn:hover {
-      background-color: rgba(158, 42, 71, 0.08);
+    .ctrl-action:hover {
+      text-decoration: underline;
     }
 
-    .console-btn.muted {
+    .ctrl-action.subtle {
       color: var(--text-muted);
+      font-weight: 400;
     }
 
-    .console-btn.muted:hover {
+    /* Vogue-Style Editorial Marquee Divider */
+    .marquee-strip {
+      background-color: var(--bg-secondary);
+      border-bottom: 1px solid var(--border-dark);
+      padding: 0.85rem 0;
+      overflow: hidden;
+      white-space: nowrap;
+    }
+
+    .marquee-track {
+      display: inline-flex;
+      gap: 2.5rem;
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.05rem;
       color: var(--text-primary);
+      animation: marqueeScroll 28s linear infinite;
     }
 
-    #oscilloscope {
-      width: 86px;
-      height: 22px;
-      display: block;
+    .marquee-track span.dot {
+      color: var(--accent);
+      font-style: normal;
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
     }
 
-    /* Sections */
+    @keyframes marqueeScroll {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* Editorial Sections */
     section {
-      padding: 6.25rem 0;
-      border-bottom: 1px solid var(--border-hairline);
+      padding: 6.5rem 0;
+      border-bottom: 1px solid var(--border-dark);
     }
 
     .section-header {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 3.25rem;
-      padding-bottom: 1rem;
-      border-bottom: 1px solid var(--text-primary);
+      margin-bottom: 3.5rem;
+      padding-bottom: 1.15rem;
+      border-bottom: 1px solid var(--border-dark);
     }
 
     .section-title {
       font-family: var(--font-serif);
-      font-size: 2.25rem;
+      font-size: clamp(2rem, 3.5vw, 2.65rem);
       font-weight: 400;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.025em;
       color: var(--text-primary);
     }
 
@@ -356,30 +418,30 @@
 
     .section-subtitle {
       font-family: var(--font-mono);
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       text-transform: uppercase;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.14em;
       color: var(--accent);
     }
 
-    /* 2-Column Research & Projects Grid with Interactive Drawer */
+    /* 2-Column Research & Projects Atelier Grid */
     .bento-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
-      gap: 1.85rem;
+      gap: 2rem;
     }
 
     .card {
       position: relative;
       background-color: var(--bg-card);
-      border: 1px solid var(--border-hairline);
-      border-radius: 6px;
-      padding: 2.35rem;
+      border: 1px solid var(--border-dark);
+      border-radius: 2px; /* Crisp magazine print edges */
+      padding: 2.5rem;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
       overflow: hidden;
-      transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
     }
 
     .card::before {
@@ -387,8 +449,8 @@
       position: absolute;
       inset: 0;
       background: radial-gradient(
-        450px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
-        rgba(176, 125, 98, 0.12),
+        420px circle at var(--mouse-x, 50%) var(--mouse-y, 50%),
+        rgba(200, 29, 90, 0.065),
         transparent 60%
       );
       opacity: 0;
@@ -401,42 +463,52 @@
     }
 
     .card:hover {
-      border-color: var(--accent-gold);
-      box-shadow: 0 18px 38px -16px rgba(20, 17, 19, 0.1);
-      transform: translateY(-3px);
+      transform: translate(-3px, -3px);
+      box-shadow: 6px 6px 0px var(--text-primary);
     }
 
     .card-full {
       grid-column: span 2;
     }
 
+    .card-top-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1.15rem;
+    }
+
     .card-tag {
       font-family: var(--font-mono);
       font-size: 0.72rem;
       text-transform: uppercase;
-      letter-spacing: 0.09em;
+      letter-spacing: 0.1em;
       color: var(--accent);
-      margin-bottom: 1rem;
-      display: block;
+    }
+
+    .card-num {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.05rem;
+      color: var(--text-muted);
     }
 
     .card-title {
       font-family: var(--font-serif);
-      font-size: 1.6rem;
+      font-size: 1.7rem;
       font-weight: 400;
-      line-height: 1.26;
+      line-height: 1.22;
       color: var(--text-primary);
-      margin-bottom: 0.9rem;
+      margin-bottom: 1rem;
     }
 
     .card-desc {
       font-size: 0.96rem;
       color: var(--text-secondary);
-      line-height: 1.72;
-      margin-bottom: 1.5rem;
+      line-height: 1.74;
+      margin-bottom: 1.65rem;
     }
 
-    /* Expandable Methodology Notes inside Cards */
     .card-details {
       max-height: 0;
       overflow: hidden;
@@ -444,17 +516,16 @@
       transition: max-height 0.4s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease, margin-bottom 0.3s ease;
       font-size: 0.9rem;
       color: var(--text-secondary);
-      background-color: var(--bg-secondary);
-      border-left: 2px solid var(--accent-gold);
+      background-color: var(--bg-primary);
+      border-left: 2px solid var(--accent);
       padding: 0 1rem;
-      border-radius: 0 4px 4px 0;
     }
 
     .card.expanded .card-details {
       max-height: 220px;
       opacity: 1;
-      padding: 0.9rem 1rem;
-      margin-bottom: 1.5rem;
+      padding: 0.95rem 1rem;
+      margin-bottom: 1.65rem;
     }
 
     .card-footer {
@@ -470,13 +541,13 @@
 
     .tech-stack {
       font-family: var(--font-mono);
-      font-size: 0.74rem;
+      font-size: 0.73rem;
       color: var(--text-muted);
     }
 
     .card-links {
       display: flex;
-      gap: 1.15rem;
+      gap: 1.2rem;
       align-items: center;
     }
 
@@ -501,7 +572,7 @@
       color: var(--accent);
     }
 
-    /* Editorial Substack List */
+    /* Editorial Substack Table of Contents */
     .writing-list {
       display: flex;
       flex-direction: column;
@@ -509,10 +580,10 @@
 
     .writing-item {
       display: grid;
-      grid-template-columns: 130px 1fr auto;
+      grid-template-columns: 140px 1fr auto;
       align-items: baseline;
       gap: 2rem;
-      padding: 1.9rem 1rem;
+      padding: 2rem 1rem;
       border-bottom: 1px solid var(--border-hairline);
       text-decoration: none;
       transition: background-color 0.25s ease, padding-left 0.25s ease;
@@ -525,14 +596,14 @@
 
     .writing-date {
       font-family: var(--font-mono);
-      font-size: 0.78rem;
-      letter-spacing: 0.06em;
+      font-size: 0.76rem;
+      letter-spacing: 0.08em;
       color: var(--accent);
     }
 
     .writing-main h3 {
       font-family: var(--font-serif);
-      font-size: 1.42rem;
+      font-size: 1.5rem;
       font-weight: 400;
       color: var(--text-primary);
       margin-bottom: 0.4rem;
@@ -551,8 +622,8 @@
 
     .writing-arrow {
       font-family: var(--font-mono);
-      font-size: 1.15rem;
-      color: var(--text-muted);
+      font-size: 1.2rem;
+      color: var(--text-primary);
       transition: transform 0.25s ease, color 0.25s ease;
     }
 
@@ -561,10 +632,11 @@
       transform: translate(4px, -4px);
     }
 
-    /* Minimal Parisian Footer */
+    /* Minimal Couture Footer */
     footer {
       padding: 4.5rem 0;
-      background-color: var(--bg-secondary);
+      background-color: var(--text-primary);
+      color: #FFFFFF;
     }
 
     .footer-inner {
@@ -585,50 +657,54 @@
     .copyright {
       font-family: var(--font-serif);
       font-style: italic;
-      font-size: 1rem;
-      color: var(--text-secondary);
+      font-size: 1.1rem;
+      color: rgba(255, 255, 255, 0.8);
     }
 
     .copy-btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
-      background-color: var(--bg-card);
-      border: 1px solid var(--border-hairline);
+      gap: 0.5rem;
+      background-color: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.25);
       border-radius: 9999px;
-      padding: 0.45rem 1rem;
+      padding: 0.5rem 1.1rem;
       font-family: var(--font-mono);
       font-size: 0.78rem;
-      color: var(--text-primary);
+      color: #FFFFFF;
       cursor: pointer;
-      transition: all 0.2s ease;
+      transition: all 0.25s ease;
     }
 
     .copy-btn:hover {
+      background-color: var(--accent);
       border-color: var(--accent);
-      color: var(--accent);
     }
 
     .footer-links {
       display: flex;
-      gap: 1.75rem;
+      gap: 2rem;
     }
 
     .footer-links a {
       font-family: var(--font-mono);
-      font-size: 0.8rem;
+      font-size: 0.78rem;
       text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--text-secondary);
+      letter-spacing: 0.1em;
+      color: rgba(255, 255, 255, 0.85);
       text-decoration: none;
       transition: color 0.2s ease;
     }
 
     .footer-links a:hover {
-      color: var(--accent);
+      color: var(--accent-champagne);
     }
 
-    @media (max-width: 768px) {
+    @media (max-width: 860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        padding: 5rem 0 4.5rem;
+      }
       .bento-grid {
         grid-template-columns: 1fr;
       }
@@ -645,16 +721,22 @@
       .nav-links {
         gap: 1.15rem;
       }
-      .hero-content {
-        padding: 5.5rem 0 4.5rem;
+      .masthead-bar {
+        display: none;
       }
     }
   </style>
 </head>
 <body>
+  <!-- Vogue-Style Issue Masthead -->
+  <div class="masthead-bar">
+    <span>Chapel Hill &bull; Durham &bull; Research Triangle</span>
+    <span><span class="accent-star">&#10022;</span> Biophysics, Neuro-AI &amp; Translational Medicine &mdash; Vol. 01</span>
+  </div>
+
   <header>
     <div class="container nav-inner">
-      <a href="#" class="brand">Your Name</a>
+      <a href="#" class="brand">Your <em>Name</em></a>
       <nav>
         <ul class="nav-links">
           <li><a href="#research">Research</a></li>
@@ -669,38 +751,59 @@
   <div class="hero-wrapper" id="hero">
     <canvas id="neuron-canvas"></canvas>
     <div class="container">
-      <div class="hero-content">
-        <div class="mono-tag">UNC-Chapel Hill &bull; Computational Biophysics &amp; Neurotechnology</div>
-        <h1 class="hero-headline">
-          Exploring how biophysical modeling and <em>artificial intelligence</em> can decode pain pathways and unlock targeted therapeutics.
-        </h1>
-        <p class="hero-bio">
-          I am an undergraduate researcher at the University of North Carolina at Chapel Hill investigating nociceptive signaling and ion channel biophysics. My academic work spans UNC and Duke, uniting quantitative neurobiology with healthcare policy and translational life-science entrepreneurship. Outside the wet lab, I build machine learning tools for molecular screening and write essays on the future of computational medicine.
-        </p>
+      <div class="hero-grid">
+        <div class="hero-left">
+          <div class="mono-tag"><span>&#10022;</span> UNC-Chapel Hill &bull; Computational Biophysics &amp; Neurotechnology</div>
+          <h1 class="hero-headline">
+            Decoding pain pathways through <em>biophysical modeling</em> &amp; artificial intelligence.
+          </h1>
+          <p class="hero-bio">
+            I am an undergraduate researcher at the University of North Carolina at Chapel Hill investigating nociceptive signaling and ion channel biophysics. My academic work spans UNC and Duke, uniting quantitative neurobiology with healthcare policy and translational life-science entrepreneurship. Outside the wet lab, I build machine learning tools for molecular screening and write essays on the future of computational medicine.
+          </p>
 
-        <div class="pill-group">
-          <a href="https://substack.com" target="_blank" rel="noopener" class="pill-btn pill-btn-primary">
-            Read on Substack
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-          </a>
-          <a href="https://github.com" target="_blank" rel="noopener" class="pill-btn pill-btn-secondary">GitHub</a>
-          <a href="https://linkedin.com" target="_blank" rel="noopener" class="pill-btn pill-btn-secondary">LinkedIn</a>
-          <a href="#contact" class="pill-btn pill-btn-secondary">Email</a>
-        </div>
+          <div class="pill-group">
+            <a href="https://substack.com" target="_blank" rel="noopener" class="pill-btn pill-btn-primary">
+              Read on Substack
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener" class="pill-btn pill-btn-secondary">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener" class="pill-btn pill-btn-secondary">LinkedIn</a>
+            <a href="#contact" class="pill-btn pill-btn-secondary">Email</a>
+          </div>
 
-        <!-- Live Interactive Electrophysiology & Dendritic Growth Bar -->
-        <div class="neuro-console" title="Click anywhere in the hero to grow a new neuron; hover branches to trigger action potentials">
-          <span class="console-status">
-            <span class="status-led" id="status-led"></span>
-            <span id="voltage-readout">-70 mV Resting</span>
-          </span>
-          <span class="console-divider"></span>
-          <canvas id="oscilloscope" width="172" height="44"></canvas>
-          <span class="console-divider"></span>
-          <button class="console-btn" id="stimulate-btn">+ Depolarize</button>
-          <button class="console-btn muted" id="reset-trees-btn">Reset Arbor</button>
+          <!-- Interactive Electrophysiology Atelier Pill -->
+          <div class="editorial-controls" title="Click anywhere in the hero to launch a propagating neural wave">
+            <span class="live-badge">
+              <span class="pulse-gem" id="status-led"></span>
+              <span id="voltage-readout">-70 mV Resting</span>
+            </span>
+            <span class="sep"></span>
+            <canvas id="oscilloscope" width="180" height="44"></canvas>
+            <span class="sep"></span>
+            <button class="ctrl-action" id="stimulate-btn">+ Fire Wave</button>
+            <button class="ctrl-action subtle" id="mode-btn">Mode: Silk Ripples</button>
+          </div>
         </div>
       </div>
+    </div>
+  </div>
+
+  <!-- Vogue Editorial Scrolling Ribbon -->
+  <div class="marquee-strip" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Ion Channel Biophysics</span> <span class="dot">&#10022;</span>
+      <span>Nociceptive Signaling Pathways</span> <span class="dot">&#10022;</span>
+      <span>Graph Neural Networks for CNS Drug Discovery</span> <span class="dot">&#10022;</span>
+      <span>Blood-Brain Barrier Permeability</span> <span class="dot">&#10022;</span>
+      <span>UNC-Chapel Hill &amp; Duke Interdisciplinary Studies</span> <span class="dot">&#10022;</span>
+      <span>Translational Neurotechnology</span> <span class="dot">&#10022;</span>
+      <!-- Duplicate for seamless loop -->
+      <span>Ion Channel Biophysics</span> <span class="dot">&#10022;</span>
+      <span>Nociceptive Signaling Pathways</span> <span class="dot">&#10022;</span>
+      <span>Graph Neural Networks for CNS Drug Discovery</span> <span class="dot">&#10022;</span>
+      <span>Blood-Brain Barrier Permeability</span> <span class="dot">&#10022;</span>
+      <span>UNC-Chapel Hill &amp; Duke Interdisciplinary Studies</span> <span class="dot">&#10022;</span>
+      <span>Translational Neurotechnology</span> <span class="dot">&#10022;</span>
     </div>
   </div>
 
@@ -708,13 +811,16 @@
     <div class="container">
       <div class="section-header">
         <h2 class="section-title">Selected Research &amp; <em>Projects</em></h2>
-        <span class="section-subtitle" id="projects">01 &mdash; Index</span>
+        <span class="section-subtitle" id="projects">01 &mdash; Portfolio Index</span>
       </div>
 
       <div class="bento-grid">
         <article class="card">
           <div>
-            <span class="card-tag">Undergraduate Research &bull; UNC-Chapel Hill</span>
+            <div class="card-top-meta">
+              <span class="card-tag">Undergraduate Research &bull; UNC-Chapel Hill</span>
+              <span class="card-num">No. 01</span>
+            </div>
             <h3 class="card-title">Biophysical Modeling of Nociceptive Signaling Pathways</h3>
             <p class="card-desc">
               Investigating structural dynamics and ligand-binding mechanisms in peripheral pain receptors. Combining electrophysiology datasets, molecular dynamics simulations, and quantitative kinetic modeling to characterize non-opioid analgesic targets.
@@ -734,7 +840,10 @@
 
         <article class="card">
           <div>
-            <span class="card-tag">Computational Neuro-AI &amp; Drug Discovery</span>
+            <div class="card-top-meta">
+              <span class="card-tag">Computational Neuro-AI &amp; Drug Discovery</span>
+              <span class="card-num">No. 02</span>
+            </div>
             <h3 class="card-title">Blood-Brain Barrier (BBB) Permeability Predictor</h3>
             <p class="card-desc">
               An open-source molecular property prediction pipeline built to evaluate central nervous system drug candidates. Utilizes graph neural networks and physicochemical descriptors to estimate passive and active BBB transport prior to synthesis.
@@ -755,7 +864,10 @@
 
         <article class="card card-full">
           <div>
-            <span class="card-tag">Interdisciplinary Focus &bull; UNC &amp; Duke</span>
+            <div class="card-top-meta">
+              <span class="card-tag">Interdisciplinary Focus &bull; UNC &amp; Duke</span>
+              <span class="card-num">No. 03</span>
+            </div>
             <h3 class="card-title">Translational Neurotechnology, Healthcare Policy &amp; Venture Strategy</h3>
             <p class="card-desc">
               Bridging foundational neuroscience with clinical translation across the Research Triangle. Coursework and research initiatives examine FDA regulatory pathways for neurotherapeutics, reimbursement economics for precision diagnostics, and early-stage biotech commercialization.
@@ -833,7 +945,8 @@
   </footer>
 
   <script>
-    // Interactive Cajal Dendritic Arborization + Live Action-Potential Oscilloscope
+    // Interactive Biophysical Silk-Filament & Neural Wave Canvas
+    // Renders fluid champagne-gold & crimson-ink action potential waves (zero dots/circles!)
     (function () {
       const canvas = document.getElementById('neuron-canvas');
       const hero = document.getElementById('hero');
@@ -844,19 +957,19 @@
       const voltageReadout = document.getElementById('voltage-readout');
       const statusLed = document.getElementById('status-led');
       const stimulateBtn = document.getElementById('stimulate-btn');
-      const resetTreesBtn = document.getElementById('reset-trees-btn');
+      const modeBtn = document.getElementById('mode-btn');
 
-      let width, height, branches, signals, somas;
-      const mouse = { x: -1000, y: -1000, vx: 0, vy: 0, lastX: -1000, lastY: -1000 };
+      let width, height;
+      const mouse = { x: -1000, y: -1000, active: false };
+      let waves = []; // Expanding action-potential ripples from clicks or mouse sweeps
+      let visualMode = 'silk'; // 'silk' (flowing axon ribbons) or 'lattice' (geometric neural field)
 
-      // Live membrane potential history for mini oscilloscope (-70mV resting -> +35mV spike -> -80mV hyperpolarization)
-      const traceLength = 86;
+      const traceLength = 90;
       const voltageTrace = new Array(traceLength).fill(0);
       let spikeQueue = [];
 
-      function enqueueActionPotential() {
-        // Authentic Hodgkin-Huxley action potential waveform points
-        const waveform = [0.05, 0.22, 0.65, 1.0, 0.45, -0.18, -0.25, -0.15, -0.06, 0];
+      function enqueueSpike() {
+        const waveform = [0.08, 0.35, 0.85, 1.0, 0.42, -0.22, -0.28, -0.14, -0.05, 0];
         spikeQueue = spikeQueue.concat(waveform);
       }
 
@@ -867,150 +980,50 @@
         canvas.width = width * dpr;
         canvas.height = height * dpr;
         ctx.scale(dpr, dpr);
-        buildNeuralArbor();
       }
 
-      function growBranch(x, y, angle, length, thickness, depth, maxDepth, treeId, parentList) {
-        if (depth > maxDepth) return;
-
-        const ctrlAngle = angle + (Math.random() - 0.5) * 0.36;
-        const endX = x + Math.cos(angle) * length;
-        const endY = y + Math.sin(angle) * length;
-        const ctrlX = x + Math.cos(ctrlAngle) * (length * 0.52);
-        const ctrlY = y + Math.sin(ctrlAngle) * (length * 0.52);
-
-        const seg = {
-          x1: x, y1: y,
-          cx: ctrlX, cy: ctrlY,
-          x2: endX, y2: endY,
-          thickness: thickness,
-          depth: depth,
-          treeId: treeId,
-          phase: Math.random() * Math.PI * 2,
-          excite: 0,
-          growth: 0, // Animates smooth organic sprouting from 0 to 1
-          children: []
-        };
-
-        branches.push(seg);
-        if (parentList) parentList.push(seg);
-
-        const numSplits = depth === 0 ? 3 : (Math.random() > 0.22 ? 2 : 1);
-        for (let i = 0; i < numSplits; i++) {
-          const spread = (depth === 0 ? 0.55 : 0.42) + Math.random() * 0.25;
-          const dir = numSplits === 1
-            ? (Math.random() - 0.5) * 0.4
-            : (i - (numSplits - 1) / 2) * spread + (Math.random() - 0.5) * 0.18;
-          growBranch(
-            endX,
-            endY,
-            angle + dir,
-            length * (0.76 + Math.random() * 0.12),
-            thickness * 0.68,
-            depth + 1,
-            maxDepth,
-            treeId,
-            seg.children
-          );
-        }
-      }
-
-      function plantNeuron(x, y, angle, len, depth, instantGrowth) {
-        const idx = somas.length;
-        const roots = [];
-        const axonEndX = x - Math.cos(angle) * 58;
-        const axonEndY = y - Math.sin(angle) * 58;
-
-        const axonSeg = {
-          x1: axonEndX, y1: axonEndY,
-          cx: (axonEndX + x) / 2, cy: (axonEndY + y) / 2,
-          x2: x, y2: y,
-          thickness: 2.1,
-          depth: 0,
-          treeId: idx,
-          phase: idx,
-          excite: 0,
-          growth: instantGrowth ? 1 : 0,
-          children: roots
-        };
-        branches.push(axonSeg);
-
-        somas.push({ x: x, y: y, angle: angle, treeId: idx, roots: roots, pulse: 1 });
-        growBranch(x, y, angle, len, 2.0, 0, depth, idx, roots);
-
-        if (instantGrowth) {
-          branches.forEach((b) => { if (b.treeId === idx) b.growth = 1; });
-        } else {
-          // Immediately fire a signal up the newly sprouted neuron
-          setTimeout(() => {
-            roots.forEach((r) => triggerSignal(r));
-            enqueueActionPotential();
-          }, 180);
-        }
-      }
-
-      function buildNeuralArbor() {
-        branches = [];
-        signals = [];
-        somas = [];
-
-        const isMobile = width < 768;
-        if (isMobile) {
-          plantNeuron(width * 0.85, height * 0.88, -Math.PI * 0.68, 68, 4, true);
-        } else {
-          plantNeuron(width * 0.88, height * 0.92, -Math.PI * 0.66, 92, 5, true);
-          plantNeuron(width * 0.96, height * 0.35, Math.PI * 0.92, 82, 4, true);
-          plantNeuron(width * 0.64, height * 0.96, -Math.PI * 0.54, 74, 4, true);
-        }
-      }
-
-      function triggerSignal(seg) {
-        if (!seg) return;
-        signals.push({ seg: seg, t: 0, speed: 0.048 + Math.random() * 0.022 });
-      }
-
-      function depolarizeAll() {
-        somas.forEach((s) => {
-          s.pulse = 1;
-          s.roots.forEach((r) => triggerSignal(r));
+      function spawnWave(x, y, intensity) {
+        waves.push({
+          x: x,
+          y: y,
+          radius: 10,
+          maxRadius: Math.max(width, height) * 0.75,
+          speed: 5.5,
+          strength: intensity || 1.0
         });
-        enqueueActionPotential();
+        if (spikeQueue.length < 12) enqueueSpike();
       }
 
       function updateOscilloscope() {
         const nextVal = spikeQueue.length > 0
           ? spikeQueue.shift()
-          : (Math.random() - 0.5) * 0.035; // Subtle thermal membrane noise
+          : (Math.random() - 0.5) * 0.03;
 
         voltageTrace.push(nextVal);
         voltageTrace.shift();
 
-        // Update live mV readout
         const mv = Math.round(-70 + nextVal * 105);
         if (nextVal > 0.25) {
           voltageReadout.textContent = `+${Math.max(5, mv)} mV Spike`;
           voltageReadout.style.color = 'var(--accent)';
-          statusLed.classList.add('firing');
+          statusLed.classList.add('active');
         } else {
           voltageReadout.textContent = `${mv} mV Resting`;
           voltageReadout.style.color = '';
-          statusLed.classList.remove('firing');
+          statusLed.classList.remove('active');
         }
 
-        // Draw mini oscilloscope trace
         const w = oscCanvas.width;
         const h = oscCanvas.height;
         oscCtx.clearRect(0, 0, w, h);
 
-        // Baseline
         oscCtx.beginPath();
         oscCtx.moveTo(0, h * 0.68);
         oscCtx.lineTo(w, h * 0.68);
-        oscCtx.strokeStyle = 'rgba(130, 117, 123, 0.25)';
+        oscCtx.strokeStyle = 'rgba(124, 111, 117, 0.25)';
         oscCtx.lineWidth = 1;
         oscCtx.stroke();
 
-        // Voltage curve
         oscCtx.beginPath();
         for (let i = 0; i < voltageTrace.length; i++) {
           const x = (i / (voltageTrace.length - 1)) * w;
@@ -1018,191 +1031,165 @@
           if (i === 0) oscCtx.moveTo(x, y);
           else oscCtx.lineTo(x, y);
         }
-        oscCtx.strokeStyle = nextVal > 0.2 ? '#9E2A47' : '#B07D62';
-        oscCtx.lineWidth = 1.6;
+        oscCtx.strokeStyle = nextVal > 0.2 ? '#C81D5A' : '#C49A6C';
+        oscCtx.lineWidth = 1.7;
         oscCtx.stroke();
       }
 
-      let frameCount = 0;
+      let frame = 0;
       function animate(time) {
         ctx.clearRect(0, 0, width, height);
-        const tSec = time * 0.001;
-        frameCount++;
+        const t = time * 0.0012;
+        frame++;
 
-        if (frameCount % 2 === 0) {
+        if (frame % 2 === 0) {
           updateOscilloscope();
         }
 
-        // 1. Draw dendritic branches with interactive cursor attraction & growth
-        for (let i = 0; i < branches.length; i++) {
-          const b = branches[i];
-
-          // Smooth sequential sprouting animation for newly clicked neurons
-          if (b.growth < 1) {
-            b.growth = Math.min(1, b.growth + 0.055);
-          }
-
-          const sway = Math.sin(tSec * 1.1 + b.phase + b.depth * 0.6) * (0.6 + b.depth * 0.45);
-          let x1 = b.x1 + (b.depth === 0 ? 0 : sway * 0.5);
-          let y1 = b.y1;
-          let cx = b.cx + sway;
-          let cy = b.cy - sway * 0.3;
-          let x2 = b.x2 + sway * 1.25;
-          let y2 = b.y2 - sway * 0.4;
-
-          // Subtle tropism: dendritic tips gently lean toward nearby cursor
-          const distMouse = Math.hypot(mouse.x - x2, mouse.y - y2);
-          if (distMouse < 130 && distMouse > 1) {
-            const pull = ((130 - distMouse) / 130) * (2.5 + b.depth * 1.4);
-            x2 += ((mouse.x - x2) / distMouse) * pull;
-            y2 += ((mouse.y - y2) / distMouse) * pull;
-          }
-
-          // Apply growth interpolation if branch is still sprouting
-          if (b.growth < 1) {
-            x2 = x1 + (x2 - x1) * b.growth;
-            y2 = y1 + (y2 - y1) * b.growth;
-            cx = x1 + (cx - x1) * b.growth;
-            cy = y1 + (cy - y1) * b.growth;
-          }
-
-          b.sx1 = x1; b.sy1 = y1;
-          b.scx = cx; b.scy = cy;
-          b.sx2 = x2; b.sy2 = y2;
-
-          if (distMouse < 70) {
-            b.excite = Math.min(1, b.excite + 0.14);
-            if (Math.random() < 0.09 && b.children.length > 0) {
-              triggerSignal(b.children[Math.floor(Math.random() * b.children.length)]);
-              if (spikeQueue.length === 0) enqueueActionPotential();
-            }
-          } else {
-            b.excite = Math.max(0, b.excite - 0.022);
-          }
-
-          ctx.beginPath();
-          ctx.moveTo(x1, y1);
-          ctx.quadraticCurveTo(cx, cy, x2, y2);
-
-          if (b.excite > 0.05) {
-            ctx.strokeStyle = `rgba(158, 42, 71, ${0.3 + b.excite * 0.58})`;
-            ctx.lineWidth = b.thickness + b.excite * 0.65;
-          } else {
-            const alpha = Math.max(0.18, 0.44 - b.depth * 0.045);
-            ctx.strokeStyle = b.depth % 2 === 0
-              ? `rgba(176, 125, 98, ${alpha + 0.1})`
-              : `rgba(72, 63, 68, ${alpha})`;
-            ctx.lineWidth = b.thickness;
-          }
-          ctx.lineCap = 'round';
-          ctx.stroke();
-        }
-
-        // 2. Draw authentic pyramidal/Purkinje teardrop somas
-        for (let s of somas) {
-          if (s.pulse > 0) s.pulse = Math.max(0, s.pulse - 0.03);
-
-          ctx.save();
-          ctx.translate(s.x, s.y);
-          ctx.rotate(s.angle);
-
-          const scale = 1 + s.pulse * 0.18;
-          ctx.scale(scale, scale);
-
-          ctx.beginPath();
-          ctx.moveTo(11, 0);
-          ctx.quadraticCurveTo(-2, -7.5, -10, -4.5);
-          ctx.quadraticCurveTo(-7, 0, -10, 4.5);
-          ctx.quadraticCurveTo(-2, 7.5, 11, 0);
-          ctx.closePath();
-
-          ctx.fillStyle = s.pulse > 0.1
-            ? `rgba(158, 42, 71, ${0.18 + s.pulse * 0.25})`
-            : 'rgba(176, 125, 98, 0.22)';
-          ctx.fill();
-          ctx.strokeStyle = 'rgba(158, 42, 71, 0.58)';
-          ctx.lineWidth = 1.2;
-          ctx.stroke();
-
-          ctx.restore();
-        }
-
-        // 3. Occasional spontaneous firing
-        if (Math.random() < 0.035 && somas.length > 0) {
-          const randomSoma = somas[Math.floor(Math.random() * somas.length)];
-          if (randomSoma.roots.length > 0) {
-            triggerSignal(randomSoma.roots[Math.floor(Math.random() * randomSoma.roots.length)]);
+        // Update expanding action potential waves
+        for (let wIdx = waves.length - 1; wIdx >= 0; wIdx--) {
+          const w = waves[wIdx];
+          w.radius += w.speed;
+          w.strength *= 0.982;
+          if (w.radius > w.maxRadius || w.strength < 0.02) {
+            waves.splice(wIdx, 1);
           }
         }
 
-        // 4. Render traveling impulses along the branches
-        for (let k = signals.length - 1; k >= 0; k--) {
-          const sig = signals[k];
-          sig.t += sig.speed;
-          const b = sig.seg;
+        if (visualMode === 'silk') {
+          // Mode 1: Couture Silk Axon Filaments — continuous flowing biophysical wave strands
+          // that ripple in 3D-like displacement when you move your mouse or trigger a wave
+          const strandCount = 22;
+          const stepX = 18;
 
-          if (sig.t >= 1) {
-            b.excite = 0.9;
-            if (b.children && b.children.length > 0) {
-              for (let child of b.children) {
-                if (Math.random() < 0.8) {
-                  triggerSignal(child);
+          for (let s = 0; s < strandCount; s++) {
+            const norm = s / (strandCount - 1);
+            const baseY = height * (0.12 + norm * 0.78);
+            const isHeroStrand = s % 4 === 0;
+
+            ctx.beginPath();
+            let maxExcitation = 0;
+
+            for (let x = -20; x <= width + 20; x += stepX) {
+              // Organic multi-frequency harmonic wave
+              let yOffset =
+                Math.sin(x * 0.0045 + t + s * 0.35) * 26 +
+                Math.cos(x * 0.009 - t * 0.7 + s * 0.2) * 12;
+
+              // Interactive cursor displacement (silk strands part & lift around pointer)
+              if (mouse.active) {
+                const dx = x - mouse.x;
+                const dy = (baseY + yOffset) - mouse.y;
+                const dist = Math.hypot(dx, dy);
+                if (dist < 170) {
+                  const force = Math.pow(1 - dist / 170, 2);
+                  yOffset += (dy >= 0 ? 1 : -1) * force * 42;
+                  maxExcitation = Math.max(maxExcitation, force);
                 }
               }
+
+              // Action potential wave ring displacement
+              for (let w of waves) {
+                const distToWave = Math.abs(Math.hypot(x - w.x, (baseY + yOffset) - w.y) - w.radius);
+                if (distToWave < 55) {
+                  const ripple = (1 - distToWave / 55) * w.strength;
+                  yOffset -= Math.sin((1 - distToWave / 55) * Math.PI) * ripple * 28;
+                  maxExcitation = Math.max(maxExcitation, ripple);
+                }
+              }
+
+              const py = baseY + yOffset;
+              if (x === -20) ctx.moveTo(x, py);
+              else ctx.lineTo(x, py);
             }
-            signals.splice(k, 1);
-            continue;
+
+            if (maxExcitation > 0.12) {
+              ctx.strokeStyle = `rgba(200, 29, 90, ${Math.min(0.75, 0.2 + maxExcitation * 0.65)})`;
+              ctx.lineWidth = isHeroStrand ? 1.65 : 1.15;
+            } else {
+              ctx.strokeStyle = isHeroStrand
+                ? 'rgba(196, 154, 108, 0.42)'
+                : 'rgba(124, 111, 117, 0.18)';
+              ctx.lineWidth = isHeroStrand ? 1.25 : 0.75;
+            }
+            ctx.stroke();
           }
+        } else {
+          // Mode 2: Neural Potential Contour Field — flowing topographic voltage lines
+          const cols = Math.ceil(width / 38);
+          const rows = Math.ceil(height / 38);
+          for (let r = 0; r <= rows; r++) {
+            ctx.beginPath();
+            for (let c = 0; c <= cols; c++) {
+              const gx = c * 38;
+              const gy = r * 38;
+              let dispX = Math.sin(gy * 0.015 + t) * 12;
+              let dispY = Math.cos(gx * 0.015 - t) * 12;
 
-          const t = sig.t;
-          const inv = 1 - t;
-          const px = inv * inv * b.sx1 + 2 * inv * t * b.scx + t * t * b.sx2;
-          const py = inv * inv * b.sy1 + 2 * inv * t * b.scy + t * t * b.sy2;
+              if (mouse.active) {
+                const dx = gx - mouse.x;
+                const dy = gy - mouse.y;
+                const d = Math.hypot(dx, dy);
+                if (d < 160 && d > 1) {
+                  const f = (1 - d / 160) * 26;
+                  dispX += (dx / d) * f;
+                  dispY += (dy / d) * f;
+                }
+              }
 
-          ctx.beginPath();
-          ctx.arc(px, py, 2.2, 0, Math.PI * 2);
-          ctx.fillStyle = 'rgba(158, 42, 71, 0.8)';
-          ctx.fill();
+              for (let w of waves) {
+                const d = Math.abs(Math.hypot(gx - w.x, gy - w.y) - w.radius);
+                if (d < 50) {
+                  dispY -= (1 - d / 50) * w.strength * 20;
+                }
+              }
 
-          ctx.beginPath();
-          ctx.arc(px, py, 5.2, 0, Math.PI * 2);
-          ctx.fillStyle = 'rgba(176, 125, 98, 0.26)';
-          ctx.fill();
+              if (c === 0) ctx.moveTo(gx + dispX, gy + dispY);
+              else ctx.lineTo(gx + dispX, gy + dispY);
+            }
+            ctx.strokeStyle = r % 3 === 0
+              ? 'rgba(200, 29, 90, 0.26)'
+              : 'rgba(196, 154, 108, 0.25)';
+            ctx.lineWidth = r % 3 === 0 ? 1.1 : 0.75;
+            ctx.stroke();
+          }
         }
 
         requestAnimationFrame(animate);
       }
 
+      let lastHoverSpike = 0;
       hero.addEventListener('mousemove', (e) => {
         const rect = hero.getBoundingClientRect();
         mouse.x = e.clientX - rect.left;
         mouse.y = e.clientY - rect.top;
-      });
+        mouse.active = true;
 
-      // Clicking anywhere in the hero plants & sprouts a brand-new neuron right where you clicked!
-      hero.addEventListener('click', (e) => {
-        if (e.target.closest('a, button, .neuro-console')) return;
-        const rect = hero.getBoundingClientRect();
-        const clickX = e.clientX - rect.left;
-        const clickY = e.clientY - rect.top;
-
-        // Cap total trees at 8 so canvas stays airy and editorial
-        if (somas.length >= 8) {
-          buildNeuralArbor();
+        const now = performance.now();
+        if (now - lastHoverSpike > 650 && spikeQueue.length === 0) {
+          enqueueSpike();
+          lastHoverSpike = now;
         }
-        const angle = -Math.PI / 2 + (Math.random() - 0.5) * 1.1;
-        plantNeuron(clickX, clickY, angle, 68 + Math.random() * 20, 4, false);
       });
 
-      stimulateBtn.addEventListener('click', depolarizeAll);
-      resetTreesBtn.addEventListener('click', () => {
-        buildNeuralArbor();
-        depolarizeAll();
+      hero.addEventListener('click', (e) => {
+        if (e.target.closest('a, button, .editorial-controls')) return;
+        const rect = hero.getBoundingClientRect();
+        spawnWave(e.clientX - rect.left, e.clientY - rect.top, 1.15);
+      });
+
+      stimulateBtn.addEventListener('click', () => {
+        spawnWave(width * 0.72, height * 0.45, 1.3);
+      });
+
+      modeBtn.addEventListener('click', () => {
+        visualMode = visualMode === 'silk' ? 'lattice' : 'silk';
+        modeBtn.textContent = visualMode === 'silk' ? 'Mode: Silk Ripples' : 'Mode: Voltage Field';
+        spawnWave(width * 0.65, height * 0.5, 1.1);
       });
 
       hero.addEventListener('mouseleave', () => {
-        mouse.x = -1000;
-        mouse.y = -1000;
+        mouse.active = false;
       });
 
       window.addEventListener('resize', resize);
